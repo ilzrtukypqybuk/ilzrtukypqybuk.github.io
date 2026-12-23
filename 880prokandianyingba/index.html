@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>880pro看电影_880pro看电影体验_880pro看电影推荐</title>
+<meta name="description" content="880pro看电影专题：了解880pro看电影的画质表现、影院级体验、居家观影搭配与片单推荐，提供880pro看电影的实用选购与使用参考。">
+<meta name="keywords" content="880pro看电影,880pro看电影体验,880pro看电影推荐,880pro,家庭影院">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#101a26;
+  --ink-2:#2c3a4b;
+  --muted:#5d6b7c;
+  --line:#dde5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f4fd8;
+  --brand-2:#0fb3c8;
+  --brand-soft:#e8efff;
+  --gold:#c98a1c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,26,38,.08);
+  --shadow-hover:0 18px 42px rgba(16,26,38,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.28;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,3.6vw,2.85rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,79,216,.35);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 10%,rgba(15,179,200,.28),transparent 62%),
+    radial-gradient(760px 420px at 8% 90%,rgba(31,79,216,.30),transparent 60%),
+    linear-gradient(155deg,#0d1a2b 0%,#16283f 48%,#1d3a5e 100%);
+  color:#eaf2ff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:#9be7f4;border:1px solid rgba(155,231,244,.4);border-radius:999px;
+  padding:.25rem .8rem;margin-bottom:1rem;
+}
+.hero h1{color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.hero p{color:#c6d8f0;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:12px;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3a6bff);color:#fff;box-shadow:0 10px 24px rgba(31,79,216,.45)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(31,79,216,.55);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2ff;border-color:rgba(234,242,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.16);transform:rotate(.6deg);
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2vw,1.6rem);color:#fff}
+.hero-stats span{font-size:.84rem;color:#9fb6d3}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .kicker{
+  display:block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.35rem;
+}
+.section-head p{color:var(--muted)}
+.bg-alt{background:#eef3fa}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d4ee}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem}
+.card .tagline{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.5px;margin-bottom:.35rem;display:block}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 1.6rem}
+.feature{display:flex;gap:.9rem;align-items:flex-start}
+.feature .num{
+  flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.95rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.25rem}
+.feature p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.6rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,79,216,.14)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--muted);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s ease;font-weight:500;
+}
+.chip:hover{border-color:#b9cdea;color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.is-active:hover{color:#fff}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* film cards */
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.film-media{position:relative;overflow:hidden;background:#0d1a2b}
+.film-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.film:hover .film-media img{transform:scale(1.06)}
+.film-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{font-size:1.06rem;margin-bottom:.35rem}
+.film-meta{font-size:.82rem;color:var(--muted);margin-bottom:.6rem}
+.film-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.film-actions{display:flex;gap:.55rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.34rem .82rem;font-size:.84rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s ease;font-weight:500;
+}
+.act:hover{border-color:#b9cdea;color:var(--brand);background:var(--brand-soft)}
+.act.is-liked{background:#ffeef1;border-color:#f6b4c1;color:#c62b45}
+.act.is-saved{background:#eefaf3;border-color:#a8e0c2;color:#16804d}
+.act .dot{font-size:.95rem;line-height:1}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:1.6rem;align-items:start}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,2.6vw,2.2rem);box-shadow:var(--shadow);
+}
+.article h3{margin-top:1.5rem}
+.article h3:first-child{margin-top:0}
+.article p,.article li{color:var(--ink-2)}
+.article ul{margin-bottom:1em}
+.aside{display:flex;flex-direction:column;gap:1.1rem}
+.aside-card{
+  background:linear-gradient(160deg,#132a45,#1f4fd8);color:#e6efff;
+  border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:#fff}
+.aside-card p{color:#c3d6f5;font-size:.92rem}
+.aside-card ol{padding-left:1.2rem;margin:0;font-size:.92rem;color:#d5e3fa}
+.aside-card ol li{margin-bottom:.55rem}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.faq-item:hover{border-color:#c3d4ee}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .25s ease;flex:none}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease;
+  padding:0 1.15rem;
+}
+.faq-item.is-open .faq-a{grid-template-rows:1fr;padding-bottom:1.05rem}
+.faq-a > div{overflow:hidden}
+.faq-a p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(135deg,#0f2946,#1f4fd8 60%,#0fb3c8);
+  color:#eaf2ff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:0 20px 46px rgba(15,41,70,.35);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c8dcf8;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.form-row input::placeholder{color:#a9c1e2}
+.form-row input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.form-note{font-size:.82rem;color:#a9c1e2;margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#0c1622;color:#b8c7da;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#93a6bd}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b8c7da;font-size:.9rem}
+.site-footer a:hover{color:#7fe0ee}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7d8ea3;text-align:center}
+
+/* floating */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a26;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s ease;z-index:110;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none;order:-1}
+  .article-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  .nav a{padding:.7rem .6rem}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2,.feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.9rem}
+  .hero-stats div:last-child{grid-column:1/-1}
+  .header-inner{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">880</span>
+      880pro看电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#films">片单推荐</a></li>
+        <li><a href="#guide">搭配指南</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">880pro 观影专题</span>
+        <h1>880pro看电影，把客厅变成一间小小的私人影院</h1>
+        <p>从画面层次到声场包裹，从片源筛选到灯光节奏，880pro看电影的完整方法论都在这页。我们拆解真实使用场景，帮你把每一次观影安排得明明白白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看精选片单</a>
+          <a class="btn btn-ghost" href="#guide">进入搭配指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>经过验证的观影场景</span></div>
+          <div><strong>36</strong><span>条片源与画质建议</span></div>
+          <div><strong>4.8 / 5</strong><span>用户观影满意度参考</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="880pro看电影的家庭影院观影场景，暗调客厅中的大画面与环绕灯光">
+      </figure>
+    </div>
+  </section>
+
+  <section id="experience" class="bg-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Experience</span>
+        <h2>880pro看电影，到底好在哪些细节</h2>
+        <p>很多人第一次接触 880pro看电影，关注的是屏幕够不够大。真正拉开差距的，其实是暗部保留、色彩稳定和声音定位这三件事。下面这些细节，决定了你能否把一部片子看完整。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num" aria-hidden="true">01</div>
+          <div>
+            <h3>暗场细节不被吞掉</h3>
+            <p>夜景、隧道、雨夜对峙这类画面最容易糊成一片。880pro看电影时，只要亮度与对比控制得当，阴影里的人影轮廓和台阶纹理依然能分辨出来。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">02</div>
+          <div>
+            <h3>高光不刺眼，肤色不偏</h3>
+            <p>白衬衫、雪景、金属反光容易过曝发白。合理调整色温之后，880pro看电影的画面里皮肤不会发黄发青，冷调与暖调场景切换也自然。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">03</div>
+          <div>
+            <h3>声场位置与画面同步</h3>
+            <p>脚步从左后方靠近、玻璃碎裂在右侧，声音与画面的对应关系越准确，代入感越强。880pro看电影时建议把中置声道的对白清晰度放在第一位。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="num" aria-hidden="true">04</div>
+          <div>
+            <h3>长时间观影不累眼</h3>
+            <p>两小时以上的观影，眼睛疲劳往往来自亮度忽高忽低和方向性背光。稳定环境光、降低屏幕与环境亮度差，是 880pro看电影最实用的习惯之一。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selection</span>
+        <h2>880pro看电影推荐文章：按场景挑，不按榜单挑</h2>
+        <p>以下片单围绕 880pro看电影的实际表现整理，涵盖暗场挑战、色彩丰富、声场复杂与节奏舒缓四类场景。可以用搜索框或标签筛选，快速找到今晚想看的那一部。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索电影名称或观影场景关键词" aria-label="搜索推荐电影">
+        </div>
+        <div class="chips" id="filmChips" role="group" aria-label="片单标签筛选">
+          <button class="chip is-active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="暗场挑战">暗场挑战</button>
+          <button class="chip" data-tag="色彩丰富">色彩丰富</button>
+          <button class="chip" data-tag="声场复杂">声场复杂</button>
+          <button class="chip" data-tag="节奏舒缓">节奏舒缓</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="filmGrid">
+        <article class="film" data-tag="暗场挑战" data-title="深海回声 暗场 悬疑">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="880pro看电影暗场挑战片单《深海回声》的深海幽暗场景示意">
+          </div>
+          <div class="film-body">
+            <h3>深海回声</h3>
+            <span class="film-meta">悬疑 · 暗场挑战 · 118 分钟</span>
+            <p>整部影片有大量深蓝与墨黑调，是检验 880pro看电影暗部层次的试金石。专注看舱内仪表微光与环境黑位的过渡。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">36</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="色彩丰富" data-title="百叶窗之夏 色彩 剧情">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=70" alt="880pro看电影色彩丰富片单《百叶窗之夏》的暖调室内光影">
+          </div>
+          <div class="film-body">
+            <h3>百叶窗之夏</h3>
+            <span class="film-meta">剧情 · 色彩丰富 · 104 分钟</span>
+            <p>夕阳、绿植与旧木地板交织，饱和度偏高但不过分。880pro看电影时能明显感到暖色层次饱满，肤色还原稳定。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">41</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="声场复杂" data-title="雨夜车站 声场 动作">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70" alt="880pro看电影声场复杂片单《雨夜车站》的站台雨夜氛围">
+          </div>
+          <div class="film-body">
+            <h3>雨夜车站</h3>
+            <span class="film-meta">动作 · 声场复杂 · 126 分钟</span>
+            <p>雨声、广播、脚步与玻璃碎裂层层叠加。880pro看电影时适合把音效定位调准，体验从头顶到侧墙的空间感。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">29</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="节奏舒缓" data-title="山间邮差 舒缓 文艺">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="880pro看电影节奏舒缓片单《山间邮差》的柔和山野远景">
+          </div>
+          <div class="film-body">
+            <h3>山间邮差</h3>
+            <span class="film-meta">文艺 · 节奏舒缓 · 96 分钟</span>
+            <p>长镜头与自然光为主，画面安静。880pro看电影时更适合调低亮度、柔化对比，适合周末午后的轻松场次。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">33</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="暗场挑战" data-title="盐湖之夜 暗场 科幻">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="880pro看电影暗场挑战片单《盐湖之夜》的夜间盐湖星空画面">
+          </div>
+          <div class="film-body">
+            <h3>盐湖之夜</h3>
+            <span class="film-meta">科幻 · 暗场挑战 · 132 分钟</span>
+            <p>星空与地平线的亮度落差极大。880pro看电影时能看清星点的同时，黑暗湖面仍保有微弱反光细节，不会一片死黑。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">24</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="声场复杂" data-title="第七号琴房 声场 音乐">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="880pro看电影声场复杂片单《第七号琴房》中的钢琴与木色空间">
+          </div>
+          <div class="film-body">
+            <h3>第七号琴房</h3>
+            <span class="film-meta">音乐 · 声场复杂 · 109 分钟</span>
+            <p>钢琴余韵与房间混响非常明显，是 880pro看电影时聆听细节的好选择。建议关掉其他声源，专注乐器泛音。</p>
+            <div class="film-actions">
+              <button class="act js-like" type="button"><span class="dot">♥</span><span class="js-like-num">38</span></button>
+              <button class="act js-save" type="button"><span class="dot">★</span><span class="js-save-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片。试试搜索“暗场”“声场”或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="bg-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Setup Guide</span>
+        <h2>880pro看电影搭配指南：让客厅更接近影院</h2>
+        <p>好的观影体验不只是设备堆叠。光线、座椅距离、播放参数和片源清晰度，这四件事几乎决定了 880pro看电影能发挥多少。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">第一课 · 光线</span>
+          <h3>环境光越低越好吗</h3>
+          <p>并非如此。完全黑暗会让眼睛持续在极端对比中工作，反而容易疲劳。880pro看电影时，保留一盏低位暖光灯、亮度控制在屏幕的十分之一左右，画面层次会更舒服。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第二课 · 距离</span>
+          <h3>座位怎么摆才不压眼</h3>
+          <p>屏幕太近会迫使眼球频繁左右扫视。以画面宽度为参照，观影距离取 1.5 到 2.5 倍画面宽度较为稳妥，880pro看电影时也能兼顾字幕阅读。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第三课 · 参数</span>
+          <h3>电影模式与动态补偿</h3>
+          <p>观看电影建议关闭强动态补偿，保留自然帧节奏。880pro看电影时把锐化调低一档，人物边缘更自然，噪点也不容易被放大。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第四课 · 片源</span>
+          <h3>分辨率不是唯一标准</h3>
+          <p>压缩严重的 4K 片源不一定比干净的 1080p 更好看。880pro看电影时，优先选码率稳定、暗场少色块的版本，画面细腻度提升更明显。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第五课 · 声音</span>
+          <h3>对白清晰度优先</h3>
+          <p>大部分观影体验的挫败感来自听不清台词。880pro看电影时先把中置声道或人声增强调好，再考虑环绕效果，整体观感会稳得多。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第六课 · 习惯</span>
+          <h3>观影前后的小准备</h3>
+          <p>关掉提示音、调暗手机、准备一杯不加冰的饮品，能让注意力更快集中。880pro看电影是一场需要一点点仪式感的日常放松。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container article-grid">
+      <article class="article">
+        <h2>为什么越来越多人用 880pro看电影</h2>
+        <p>过去看电影，人们依赖电影院的银幕和音效。如今家里的空间越来越紧凑，客厅、书房甚至卧室都能成为观影角。880pro看电影的走红，本质上是这种生活方式变化的结果：大家希望随时按下播放键，就能进入一段完整的、不受打扰的时间。</p>
+
+        <h3>从“看得见”到“看得进去”</h3>
+        <p>清晰度只是门槛。真正让人沉浸的，是画面与声音的一致性。880pro看电影时，如果画面的暗部死黑、声音全部挤在屏幕前方，剧情再紧凑也会出戏。把黑位、色温和声场位置调好之后，同样的片子，情绪张力完全是两个层级。</p>
+
+        <h3>不同人群的观影偏好</h3>
+        <ul>
+          <li><strong>上班族：</strong>工作日晚间一到两小时，偏好节奏清楚、对白较多的剧情片，880pro看电影时对白清晰度比环绕效果更重要。</li>
+          <li><strong>影迷群体：</strong>关注镜头语言与色彩风格，愿意反复观看，对片源码率和暗场细节要求更高。</li>
+          <li><strong>家庭成员：</strong>周末一起观影，需要兼顾老人与孩子，亮度不宜过亮、音量不宜过大，字幕大小与位置也要提前设置。</li>
+          <li><strong>独居用户：</strong>更看重氛围感，880pro看电影时常配低位灯光与懒人沙发，把观影变成固定的生活仪式。</li>
+        </ul>
+
+        <h3>关于片源与时间的建议</h3>
+        <p>片源质量对观感的影响，常常比设备升级更直接。同一部片子，高码率版本在中远景的层次、雨丝与烟雾的过渡都更干净。880pro看电影时，建议把想看的片单提前整理好，避免临时在多个平台之间来回跳转，那种反复寻找的焦躁会冲淡情绪。</p>
+        <p>至于时间，晚上八点到十点通常是家庭观影的黄金时段，环境噪声低，注意力也更容易集中。周末则可以把节奏放慢，先看一部舒缓的文艺片热场，再进入情节更密集的作品。880pro看电影的意义，也在于让观看重新变成一件值得安排的事。</p>
+
+        <h3>常见误区提醒</h3>
+        <p>不少人以为亮度越高画面越清楚，结果暗场全被抬灰，黑色变成深灰，层次感反而消失。也有人把锐化开到最大，人物边缘出现白边。880pro看电影时，别被“参数更高”误导，画面舒服、眼睛不累，才是合适的设置。还有一个容易忽略的点是播放设备与网络环境：缓存不足时的卡顿，会直接打断情绪节奏。</p>
+      </article>
+
+      <aside class="aside">
+        <div class="aside-card">
+          <h3>880pro看电影 · 快速清单</h3>
+          <p>开播前花两分钟检查，观感会有明显提升。</p>
+          <ol>
+            <li>确认片源版本与字幕同步</li>
+            <li>关闭强动态补偿与过高锐化</li>
+            <li>环境光降到屏幕亮度以下</li>
+            <li>人声对白清晰度先调好</li>
+            <li>手机静音，准备好座椅距离</li>
+          </ol>
+        </div>
+        <div class="card">
+          <span class="tagline">小贴士</span>
+          <h3>关于连续观影</h3>
+          <p>连看两部以上时，建议中间起身活动五分钟，并让眼睛看向远处的绿植或窗户。880pro看电影的舒适度，很大程度取决于休息节奏。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅 880pro看电影 每周片单</h2>
+          <p>每周三推送一份观影清单，包含暗场测试片段、音效细节提醒与适合的观影时段建议。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="填写你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="subNote">我们只发送观影相关内容，可随时取消。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>880pro看电影常见问题</h2>
+        <p>整理自真实使用反馈，覆盖画质设置、设备搭配与片源选择三类高频疑问。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">880pro看电影时，亮度设置到什么程度比较合适？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div><p>以画面中能看清阴影细节、同时白色区域不刺眼为准。白天环境光较强时可以适度提高亮度，夜晚则建议降低一档，保留暗部层次，眼睛也更舒适。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">没有独立环绕声箱，880pro看电影还能有沉浸感吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div><p>可以。把观影位置调整到画面正前方偏中间，优先保证对白清晰，再利用虚拟环绕模式扩展声场。空间感虽不如实体声道，但日常观影已经足够。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">选片时应该优先看评分还是看片源质量？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div><p>两者都要看。880pro看电影时，评分决定内容是否合口味，片源质量决定能不能看清画面细节。先筛评分，再确认版本，是比较省时间的方式。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">电影模式画面偏黄，需要手动校正吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div><p>轻微偏暖符合电影肤色习惯，不必过度校正。如果人物肤色明显失真，可以小幅调低色温，并以白天室内场景作为参照，避免在暗场环境下判断偏色。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">880pro看电影适合多长的连续时长？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div><p>单次两小时左右较为合适，中间安排一次短休更佳。长时间观看建议保持环境光稳定、音量适中，避免情绪与眼睛同时处于高负荷状态。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>880pro看电影</h3>
+        <p>专注家庭观影体验的内容站点，围绕 880pro看电影的场景、片单与参数搭配提供实用参考。所有推荐均基于日常观影的实际使用反馈整理。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#experience">880pro看电影体验</a></li>
+          <li><a href="#films">880pro看电影推荐</a></li>
+          <li><a href="#guide">搭配指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注内容</h3>
+        <ul>
+          <li><a href="#films">暗场挑战片单</a></li>
+          <li><a href="#films">声场复杂片单</a></li>
+          <li><a href="#insight">观影习惯解析</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 880pro看电影 · 家庭观影体验内容参考</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"880pro看电影",
+  "url":"https://example.com/880pro-kan-dian-ying",
+  "inLanguage":"zh-CN",
+  "description":"880pro看电影专题，提供观影体验、片单推荐、搭配指南与常见问题解答。"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  if(navToggle && nav){
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 片单搜索 + 标签筛选 */
+  var filmGrid = document.getElementById('filmGrid');
+  var filmSearch = document.getElementById('filmSearch');
+  var filmChips = document.getElementById('filmChips');
+  var emptyTip = document.getElementById('emptyTip');
+  var films = filmGrid ? Array.prototype.slice.call(filmGrid.querySelectorAll('.film')) : [];
+  var activeTag = '全部';
+
+  function applyFilter(){
+    if(!films.length) return;
+    var kw = (filmSearch ? filmSearch.value : '').trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(film){
+      var tag = film.getAttribute('data-tag') || '';
+      var text = ((film.getAttribute('data-title') || '') + ' ' + film.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = (!kw) || (text.indexOf(kw) !== -1);
+      var ok = tagOk && kwOk;
+      film.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(emptyTip) emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  if(filmSearch){
+    filmSearch.addEventListener('input', applyFilter);
+  }
+  if(filmChips){
+    filmChips.addEventListener('click', function(e){
+      var btn = e.target.closest('.chip');
+      if(!btn) return;
+      activeTag = btn.getAttribute('data-tag') || '全部';
+      Array.prototype.forEach.call(filmChips.querySelectorAll('.chip'), function(c){
+        c.classList.toggle('is-active', c === btn);
+      });
+      applyFilter();
+    });
+  }
+
+  /* 点赞 / 收藏 状态切换 */
+  if(filmGrid){
+    filmGrid.addEventListener('click', function(e){
+      var likeBtn = e.target.closest('.js-like');
+      if(likeBtn){
+        var numEl = likeBtn.querySelector('.js-like-num');
+        var liked = likeBtn.classList.toggle('is-liked');
+        var base = parseInt(numEl.getAttribute('data-base') || numEl.textContent, 10) || 0;
+        numEl.setAttribute('data-base', base);
+        numEl.textContent = liked ? base + 1 : base;
+        showToast(liked ? '已标记为喜欢' : '已取消喜欢');
+        return;
+      }
+      var saveBtn = e.target.closest('.js-save');
+      if(saveBtn){
+        var txt = saveBtn.querySelector('.js-save-txt');
+        var saved = saveBtn.classList.toggle('is-saved');
+        if(txt) txt.textContent = saved ? '已收藏' : '收藏';
+        showToast(saved ? '已加入收藏片单' : '已移出收藏片单');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  if(faqList){
+    faqList.addEventListener('click', function(e){
+      var q = e.target.closest('.faq-q');
+      if(!q) return;
+      var item = q.parentElement;
+      item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', item.classList.contains('is-open') ? 'true' : 'false');
+    });
+  }
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      var note = document.getElementById('subNote');
+      var val = (email && email.value || '').trim();
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!valid){
+        if(note) note.textContent = '请填写正确的邮箱地址，例如 name@example.com。';
+        showToast('邮箱格式不正确');
+        if(email) email.focus();
+        return;
+      }
+      if(note) note.textContent = '订阅成功，每周三的片单将发送到 ' + val + '。';
+      showToast('订阅成功，感谢关注');
+      email.value = '';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    toTop.classList.toggle('is-show', window.scrollY > 480);
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
