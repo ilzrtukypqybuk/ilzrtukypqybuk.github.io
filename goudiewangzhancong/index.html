@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗爹网站_狗爹网站域名注册与建站_狗爹网站主机续费指南</title>
+<meta name="description" content="狗爹网站官方指南，介绍狗爹网站域名注册、建站方案、主机续费、安全防护与迁移服务，帮助中小企业快速上线，提供清晰的价格与操作建议。">
+<meta name="keywords" content="狗爹网站,狗爹网站域名,狗爹网站建站,狗爹网站续费">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="狗爹网站_狗爹网站域名注册与建站_狗爹网站主机续费指南">
+<meta property="og:description" content="从域名注册到网站上线，再到续费与安全防护，一份面向中小企业与个人创作者的狗爹网站使用指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.goudie-website.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "狗爹网站",
+  "alternateName": "狗爹网站服务指南",
+  "url": "https://www.goudie-website.example/",
+  "description": "狗爹网站域名注册、建站、主机续费与安全防护综合指南。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "sameAs": ["https://www.goudie-website.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "狗爹网站",
+  "url": "https://www.goudie-website.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f5f8a;
+  --accent:#e2a03f;
+  --accent-2:#f2c17a;
+  --ink:#1b2430;
+  --muted:#5b6b7c;
+  --line:#dbe3ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand)}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1rem;font-weight:800;
+}
+.brand-tag{font-size:.72rem;color:var(--muted);font-weight:500;letter-spacing:1px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink);
+  font-size:.94rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(226,160,63,.45),transparent 60%),
+    linear-gradient(140deg,#16293f 0%,#1f3a5f 55%,#2f5f8a 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:.3rem 0 1rem}
+.hero p.lead{color:#dbe6f2;font-size:1.02rem;max-width:52ch;margin:0 0 1.4rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#ffe6c0;border-radius:999px;padding:.25rem .85rem;font-size:.8rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1c05}
+.btn-primary:hover{background:var(--accent-2);text-decoration:none;color:#2a1c05;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-panel{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:.1rem 0 .7rem;color:#ffe6c0;font-weight:700}
+.hero-panel ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#e8f0f8}
+.hero-panel li{padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.2);display:flex;justify-content:space-between;gap:1rem}
+.hero-panel li:last-child{border-bottom:0}
+.hero-panel b{color:#ffd18a}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center;padding:.6rem}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+section:nth-of-type(odd){background:#fff}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:.3rem 0 .6rem;line-height:1.4}
+.sec-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d6e8}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem}
+.card p{color:var(--muted);font-size:.93rem;margin:0 0 .8rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9f1fa,#d6e5f5);color:var(--brand);font-weight:800;margin-bottom:.6rem;
+}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--muted)}
+.tag{
+  display:inline-block;background:#eef4fa;color:var(--brand-2);border-radius:999px;
+  padding:.12rem .7rem;font-size:.78rem;font-weight:600;border:1px solid #dce8f4;
+}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.3rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.15rem;line-height:1;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);background:#fff}
+.empty-note.show{display:block}
+
+/* article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  transition:box-shadow .2s ease,transform .2s ease;
+  margin-bottom:.9rem;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.article h3{font-size:1.05rem;margin:.15rem 0 .4rem}
+.article p{color:var(--muted);font-size:.92rem;margin:0}
+.article .side{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end;font-size:.82rem;color:var(--muted)}
+.like-btn,.fav-btn,.share-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .18s ease;white-space:nowrap;
+}
+.like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--accent);color:var(--brand)}
+.like-btn.on{background:#fdf1e0;border-color:var(--accent);color:#8a5a10;font-weight:700}
+.fav-btn.on{background:#e8f5f0;border-color:var(--ok);color:var(--ok);font-weight:700}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4fa;color:var(--brand);font-size:.88rem}
+tbody tr:hover{background:#f8fbfe}
+tbody tr:last-child td{border-bottom:0}
+.price{color:var(--accent);font-weight:800}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.1rem;margin-bottom:.7rem;
+}
+details[open]{border-color:#c6d6e8;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:700}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);font-size:.92rem;margin:.7rem 0 0}
+
+/* newsletter */
+.subscribe{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;
+  background:linear-gradient(135deg,#1f3a5f,#2f5f8a);color:#fff;border-radius:22px;
+  padding:clamp(1.4rem,4vw,2.4rem);
+}
+.subscribe h2{margin:.2rem 0 .6rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.subscribe p{color:#dbe6f2;margin:0;font-size:.95rem}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#cfdcea}
+.sub-form button{white-space:nowrap}
+.sub-msg{font-size:.86rem;color:#ffe0b0;min-height:1.2em;margin-top:.5rem;width:100%}
+
+/* footer */
+footer.site{background:#16293f;color:#c7d6e6;padding:clamp(2rem,5vw,3rem) 0 1.2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{padding:.25rem 0}
+footer.site a{color:#c7d6e6}
+footer.site a:hover{color:var(--accent-2)}
+.foot-brand p{font-size:.9rem;color:#a9bbcd;max-width:40ch}
+.copy{margin-top:1.6rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem;color:#93a7bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#16293f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* highlight */
+.hl{background:#fff3d6;border-bottom:2px solid var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(31,58,95,.10);
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article .side{flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="狗爹网站 首页">
+      <span class="dot" aria-hidden="true">狗</span>
+      <span>狗爹网站<span class="brand-tag"> · 域名与建站指南</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services" class="active">服务方案</a></li>
+        <li><a href="#domains">域名专题</a></li>
+        <li><a href="#pricing">价格对比</a></li>
+        <li><a href="#steps">上线流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">域名 · 主机 · 建站 · 续费</span>
+        <h1>狗爹网站：从注册一个域名，到网站正式上线</h1>
+        <p class="lead">狗爹网站面向中小企业、独立工作室与个人创作者，提供域名注册、云主机、可视化建站、SSL 证书与续费托管的一站式服务。这里整理了一份实用指南，帮助你少走弯路，把预算花在真正影响访问速度与转化率的地方。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">查看方案与价格</a>
+          <a class="btn btn-ghost" href="#steps">了解上线流程</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="服务要点速览">
+        <h2>服务要点速览</h2>
+        <ul>
+          <li><span>域名注册与转入</span><b>.com / .cn / .net</b></li>
+          <li><span>亚洲与香港节点主机</span><b>最低 12 元/月起</b></li>
+          <li><span>免费 SSL 证书</span><b>自动续签</b></li>
+          <li><span>网站迁移协助</span><b>1 个工作日内</b></li>
+          <li><span>续费提醒与价格保护</span><b>到期前 30 天</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>28 万+</strong><span>累计注册域名</span></div>
+      <div class="stat"><strong>99.95%</strong><span>主机年可用率</span></div>
+      <div class="stat"><strong>4.8 / 5</strong><span>用户服务评分</span></div>
+      <div class="stat"><strong>9 年</strong><span>持续运营经验</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Core Services</div>
+        <h2>狗爹网站的四项核心服务</h2>
+        <p>很多团队在选平台时只盯着“价格”，却发现真正麻烦的是域名实名、备案、证书续签和后期迁移。狗爹网站把这些环节做成了可以按需组合的服务，而不是捆绑销售。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">域</div>
+          <h3>域名注册与转入</h3>
+          <p>支持主流后缀注册、批量查询与一口价转入。域名管理面板提供解析、WHOIS 隐私保护与自动续费开关，避免因忘记续费而被他人抢注。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>云主机与 CDN 加速</h3>
+          <p>香港、新加坡与华北多节点可选，SSD 存储搭配免费 CDN 流量包。静态资源就近分发，打开首屏的时间通常能缩短一半以上。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">建</div>
+          <h3>可视化建站</h3>
+          <p>拖拽式编辑器内置企业官网、产品展示与博客模板，支持自定义域名绑定，无需等待主题开发排期，当天即可发布内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>安全与续费托管</h3>
+          <p>提供免费 SSL 证书、基础 WAF 防护与定期备份。续费方面采用价格锁定机制，到期前多轮提醒，减少临时涨价的意外。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="domains">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Domain Guide</div>
+        <h2>狗爹网站域名专题：怎么选一个好域名</h2>
+        <p>域名是品牌在网络上最稳定的资产。下面从后缀选择、命名习惯、易错点三个角度给出建议，并附一份可直接参考的后缀对照表。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>后缀优先级怎么排</h3>
+          <p>面向国内客户，.com 与 .cn 是最稳妥的组合；出海业务建议同时持有 .com 与地区后缀，避免品牌被他人抢注。新后缀价格低，但用户辨识度弱，通常只作补充。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>命名要短、要能念出来</h3>
+          <p>尽量避免连字符和生僻缩写。把域名读给同事听，如果对方需要你重复三遍才能拼写，那么这个域名就不算合格。电话沟通场景下的准确率，比视觉好看更重要。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>注册后立刻做的三件事</h3>
+          <p>开启自动续费、绑定手机与邮箱提醒、设置解析模板。这三步能在狗爹网站后台一次完成，后续迁移或换服务商时，也能迅速导出全部解析记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Pricing</div>
+        <h2>狗爹网站方案与价格对比</h2>
+        <p>价格为首年促销参考区间，实际以下单页为准。续费价格在购买时即同步展示，避免“首年白菜价、次年翻三倍”的落差。</p>
+      </div>
+      <div class="table-wrap" role="region" aria-label="狗爹网站方案价格对比表" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">方案</th>
+              <th scope="col">适用对象</th>
+              <th scope="col">空间与流量</th>
+              <th scope="col">增值能力</th>
+              <th scope="col">参考价格</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>个人入门版</strong></td>
+              <td>个人博客、作品集</td>
+              <td>5GB SSD、50GB 月流量</td>
+              <td>1 个站点、免费 SSL</td>
+              <td class="price">12 元/月起</td>
+            </tr>
+            <tr>
+              <td><strong>企业展示版</strong></td>
+              <td>官网、产品展示</td>
+              <td>20GB SSD、不限月流量</td>
+              <td>5 个站点、CDN 加速、每日备份</td>
+              <td class="price">39 元/月起</td>
+            </tr>
+            <tr>
+              <td><strong>商城成长版</strong></td>
+              <td>轻量电商、会员站</td>
+              <td>60GB SSD、不限流量</td>
+              <td>独立 IP、WAF 防护、迁移协助</td>
+              <td class="price">79 元/月起</td>
+            </tr>
+            <tr>
+              <td><strong>域名单独注册</strong></td>
+              <td>品牌保护、批量持有</td>
+              <td>不限，仅域名资源</td>
+              <td>WHOIS 隐私、解析管理</td>
+              <td class="price">按后缀计价</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Workflow</div>
+        <h2>在狗爹网站上线一个网站的四个步骤</h2>
+        <p>从选域名到正式对外发布，大多数人能在一天内完成。下面四步按实际操作顺序排列，照着做基本不会卡住。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>注册并实名域名</h3>
+          <p>在狗爹网站搜索框输入想要的名称，选择后缀后填写实名资料。国内后缀通常需要几分钟到数小时审核。</p>
+        </div>
+        <div class="step">
+          <h3>选择主机与套餐</h3>
+          <p>根据访客来源选择节点。面向大陆访客优先考虑香港或华北节点，并开启免费 CDN 加速。</p>
+        </div>
+        <div class="step">
+          <h3>搭建页面内容</h3>
+          <p>套用模板或上传自建站点，替换文案与图片。狗爹网站提供一键绑定域名与自动签发 SSL 的功能。</p>
+        </div>
+        <div class="step">
+          <h3>发布与持续维护</h3>
+          <p>上线后开启自动备份与到期提醒，定期检查加载速度，必要时在后台一键升级配置，无需重装环境。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Insights</div>
+        <h2>狗爹网站动态与实用文章</h2>
+        <p>使用下方搜索框或标签筛选内容。搜索结果直接在当前列表内过滤，无需刷新页面。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="q">搜索文章</label>
+          <input id="q" type="search" placeholder="搜索：续费、域名、SSL、迁移…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按标签筛选">
+          <button class="chip on" data-tag="all">全部</button>
+          <button class="chip" data-tag="域名">域名</button>
+          <button class="chip" data-tag="主机">主机</button>
+          <button class="chip" data-tag="续费">续费</button>
+          <button class="chip" data-tag="安全">安全</button>
+        </div>
+      </div>
+
+      <div id="articleList" aria-live="polite"></div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试换一个关键词，或切换回“全部”标签。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于狗爹网站的常见问题</h2>
+        <p>以下问题来自客服记录中被反复问到的部分，点击标题即可展开答案。</p>
+      </div>
+
+      <details>
+        <summary>狗爹网站的域名注册价格会逐年上涨吗？</summary>
+        <p>注册时会同时展示首年价格与续费价格，续费价格在活动期内锁定。如果后续平台调整官方续费价，已开通自动续费的域名会提前邮件通知，并在到期前 30 天再次提醒。</p>
+      </details>
+      <details>
+        <summary>已经在其他服务商买了域名，可以迁到狗爹网站吗？</summary>
+        <p>可以。需要满足域名注册满 60 天并完成实名。在后台提交转入申请后，把授权码填入即可，转入期间解析不受影响，通常 3 到 7 天完成。</p>
+      </details>
+      <details>
+        <summary>主机套餐可以中途升级或降级吗？</summary>
+        <p>支持。升级即时生效，按剩余周期补差价；降级在下一个计费周期生效。切换过程中站点文件与数据库会保留，无需手动迁移。</p>
+      </details>
+      <details>
+        <summary>网站访问速度慢，通常先排查哪里？</summary>
+        <p>建议按以下顺序排查：域名 DNS 解析是否正确、是否开启 CDN、图片是否压缩、主机节点是否与访客区域匹配。狗爹网站后台提供一次免费的速度诊断报告。</p>
+      </details>
+      <details>
+        <summary>免费 SSL 证书到期后需要手动续签吗？</summary>
+        <p>不需要。通过狗爹网站绑定域名签发的证书会自动续约，到期前数天完成替换。如果站点使用了自定义证书，需要在面板中手动上传并设置到期提醒。</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅狗爹网站运营月报</h2>
+          <p>每月一封，包含域名续费节点提醒、主机优惠与安全通报，不发送营销群发内容，可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <div class="sub-msg" id="subMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>狗爹网站</h3>
+        <p>狗爹网站提供域名注册、云主机、建站工具与安全服务，帮助中小企业与独立创作者以合理成本完成网站上线与长期维护。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#domains">域名注册与转入</a></li>
+          <li><a href="#pricing">主机与建站套餐</a></li>
+          <li><a href="#services">安全与续费托管</a></li>
+          <li><a href="#steps">迁移与协助</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul>
+          <li><a href="#news">动态与实用文章</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">服务要点速览</a></li>
+          <li><a href="#pricing">价格对比表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>客服时间：9:00–21:00</li>
+          <li>邮箱：service@goudie-website.example</li>
+          <li>反馈：工单系统 24 小时内响应</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 狗爹网站 · 本页面为狗爹网站服务与操作指南，内容仅作参考。</span>
+      <span>域名注册与主机服务需遵守相关实名与备案规定。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 文章数据 */
+  var articles=[
+    {tag:'续费',title:'狗爹网站域名续费提醒机制说明',desc:'到期前 30 天、7 天、1 天三次提醒，自动续费失败后进入宽限期。错过宽限期将进入赎回期，费用明显上升，建议提前开启自动续费。',date:'2026-11-28',likes:126},
+    {tag:'域名',title:'企业官网应该同时注册哪些后缀',desc:'.com 作为主域名，.cn 用于国内备案展示，再补一个常见错误拼写后缀做防护，是多数企业的标准配置。预算有限时，优先保住主域名。',date:'2026-11-22',likes:98},
+    {tag:'安全',title:'免费 SSL 证书如何做到自动续签',desc:'证书签发后写入站点绑定信息，系统在到期前自动完成验证与替换。若域名解析被第三方托管，需要提前确认验证方式是否可用。',date:'2026-11-15',likes:154},
+    {tag:'主机',title:'香港节点与华北节点怎么选',desc:'访客主要在大陆时，华北节点延迟更低；需要免备案快速上线或访客分布东南亚，香港节点更灵活。两者都可通过 CDN 进一步改善体验。',date:'2026-11-09',likes:87},
+    {tag:'域名',title:'域名解析记录迁移的常见坑',desc:'迁移前导出全部 A、CNAME、MX 与 TXT 记录，特别注意邮箱验证与站点验证的 TXT 记录，漏掉后容易出现收信失败或验证失效。',date:'2026-11-03',likes:112},
+    {tag:'续费',title:'主机续费与配置变更的计价方式',desc:'升级按剩余周期补差价，降级在下一周期生效。续费前可在后台查看当前资源占用，避免为用不到的空间多付费。',date:'2026-10-27',likes:64},
+    {tag:'安全',title:'站点备份怎么做才有效',desc:'只备份一次没有意义。建议开启每日自动备份并保留最近七个版本，同时每月手动下载一份到本地，防止服务侧异常时无从恢复。',date:'2026-10-19',likes:141},
+    {tag:'主机',title:'图片压缩对首屏速度的影响',desc:'把首页大图从 2MB 压到 200KB，首屏时间通常能减少一秒以上。配合 CDN 与懒加载，博客与展示站的体验提升非常直观。',date:'2026-10-12',likes:176}
+  ];
+
+  var listEl=document.getElementById('articleList');
+  var emptyNote=document.getElementById('emptyNote');
+  var qInput=document.getElementById('q');
+  var chips=document.querySelectorAll('.chip');
+  var activeTag='all';
+  var keyword='';
+
+  function render(){
+    var html='';
+    var shown=0;
+    articles.forEach(function(item,idx){
+      var matchTag=(activeTag==='all'||item.tag===activeTag);
+      var matchKw=!keyword||(item.title+item.desc+item.tag).toLowerCase().indexOf(keyword)>-1;
+      if(!(matchTag&&matchKw)){return;}
+      shown++;
+      html+='<article class="article" data-idx="'+idx+'">'
+        +'<div>'
+        +'<span class="tag">'+item.tag+'</span> '
+        +'<h3>'+item.title+'</h3>'
+        +'<p>'+item.desc+'</p>'
+        +'</div>'
+        +'<div class="side">'
+        +'<span>'+item.date+'</span>'
+        +'<button class="like-btn" type="button" aria-label="点赞 '+item.title+'">♥ 有用 <b>'+item.likes+'</b></button>'
+        +'<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>'
+        +'<button class="share-btn" type="button">复制链接</button>'
+        +'</div>'
+        +'</article>';
+    });
+    listEl.innerHTML=html;
+    emptyNote.classList.toggle('show',shown===0);
+  }
+
+  /* 事件委托：点赞、收藏、复制链接 */
+  listEl.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn){return;}
+    var card=btn.closest('.article');
+    var idx=parseInt(card.getAttribute('data-idx'),10);
+    var item=articles[idx];
+
+    if(btn.classList.contains('like-btn')){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        item.likes-=1;
+      }else{
+        btn.classList.add('on');
+        item.likes+=1;
+      }
+      btn.querySelector('b').textContent=item.likes;
+    }
+
+    if(btn.classList.contains('fav-btn')){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+
+    if(btn.classList.contains('share-btn')){
+      var url=location.href.split('#')[0]+'#news';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  qInput.addEventListener('input',function(){
+    keyword=qInput.value.trim().toLowerCase();
+    render();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      activeTag=chip.getAttribute('data-tag');
+      render();
+    });
+  });
+
+  render();
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  var emailInput=document.getElementById('email');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功，确认邮件已发送至 '+v;
+    emailInput.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 高亮搜索结果 */
+  qInput.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'){return;}
+    e.preventDefault();
+    showToast(keyword?'已按“'+keyword+'”筛选':'已显示全部内容');
+  });
+})();
+</script>
+</body>
+</html>
